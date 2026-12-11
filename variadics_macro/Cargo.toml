@@ -1,7 +1,7 @@
 [package]
 name = "variadics_macro"
 publish = true
-version = "0.8.0-alpha.3"
+version = "0.9.0"
 documentation = "https://docs.rs/variadics/"
 description = "Procedural macros for the `variadics` crate."
 edition = { workspace = true }
@@ -22,4 +22,4 @@ syn = { version = "2.0.0", features = ["full", "parsing", "visit-mut"] }
 [dev-dependencies]
 prettyplease = "0.2.0"
 # Only used by the README doctest.
-variadics = { path = "../variadics", version = "=0.2.0-alpha.4" }
+variadics = { path = "../variadics", version = "0.3.0" }
