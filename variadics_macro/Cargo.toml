@@ -16,10 +16,10 @@ workspace = true
 
 [dependencies]
 proc-macro2 = "1.0.63"
-proc-macro-crate = "3.3"
 quote = "1.0.0"
 syn = { version = "2.0.0", features = ["full", "parsing", "visit-mut"] }
-variadics = { path = "../variadics", version = "=0.2.0-alpha.4" }
 
 [dev-dependencies]
 prettyplease = "0.2.0"
+# Only used by the README doctest.
+variadics = { path = "../variadics", version = "=0.2.0-alpha.4" }
